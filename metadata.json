@@ -1,0 +1,5 @@
+{
+  "name": "NexusStore Dashboard",
+  "description": "A high-performance product dashboard featuring real-time filtering, search, and favorites management using Redux Toolkit and the Fake Store API.",
+  "requestFramePermissions": []
+}
